@@ -24,8 +24,8 @@ const STATIONS = [
   'Zinal',
   'Vercorin',
   'Evolène',
-  'Arolla',
   'Les Marécottes',
+  'Arolla',
   'Torgon',
  
   // Vaud
